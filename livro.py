@@ -1,25 +1,21 @@
-print("ola mundo")
-livro = {
-    "titulo":"dom casmurro",
-    "autor":"machado de assis",
-    "ano":1899,
+print("Hello, word!")
 
-}
-print(livro["titulo"])
-print(livro["ano"])
-
-livro["ano"] = 1900
-livro["editora"] = "garnier"
-
-print(livro)
+def media(notas) :
+    return sum(notas) / len(notas)      #return entrega o resultado
 
 
-for chave, valor in livro.items():
-    print(f"{chave}: {valor}")
+def situacao(nota, corte=7.0):
+    if nota >= corte:
+        return"aprovado"
+    return "recuperacao"
 
-if"ano"in livro:
-   print("tem ano")
 
-if "paginas" not in livro:
-    print("nao tem paginas")
+def min_max(notas):
+    return min(notas), max(notas)
 
+notas = [7,9, 5]
+print(media(notas))
+print(situacao(8))
+print(situacao(8,8.5))
+menor, maior = min_max(notas)
+print(menor, maior)
